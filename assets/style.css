@@ -236,7 +236,7 @@ ul{margin:0;padding:0;list-style:none}
 @media(max-width:900px){.samples.secondary{grid-template-columns:1fr}}
 
 .dmeta{margin:11px 0 0;padding:0;display:grid;gap:8px;font-size:12.5px;line-height:1.65}
-.dmeta div{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:baseline}
+.dmeta div{display:grid;grid-template-columns:80px 1fr;gap:10px;align-items:baseline}
 .dmeta dt{color:#8b857f;font-size:11px;letter-spacing:.04em}
 .dmeta dd{margin:0;color:#d4cfc9}
 .dmeta div:last-child dd{color:var(--accent);font-weight:600}
