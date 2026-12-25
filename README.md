@@ -13,3 +13,4 @@ Hosted on GitHub Pages from the `main` branch root. No build step: push and it i
 
 Contact details on the site are the only ones that should ever appear: WhatsApp +20 121 203 0491,
 scorpio0agency@gmail.com, Alexandria. No prices, no client names, no testimonials.
+- `assets/work/` — the twelve-piece wall, 640×640 WebP, lazy-loaded
