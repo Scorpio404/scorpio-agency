@@ -144,5 +144,58 @@ ul{margin:0;padding:0;list-style:none}
 .piece .pdesc{font-size:13px;color:var(--muted);line-height:1.6}
 .piece .badge{align-self:flex-start;font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--accent);border:1px solid var(--accent);padding:2px 6px;margin-bottom:2px}
 .piece.sample{background:#0d0e11}
+/* blog */
+.blog-h1{font-size:clamp(25px,3.6vw,36px);margin-top:12px}
+.postlist{display:grid;gap:14px;margin-top:30px;padding:0;list-style:none}
+.postcard{border:1px solid var(--line-soft);background:var(--bg-soft);padding:22px}
+.postcard-date{font-size:11px;letter-spacing:.1em;color:var(--muted-2);font-weight:600}
+.postcard h2{font-size:clamp(17px,2.2vw,21px);margin:8px 0 10px;line-height:1.4}
+.postcard h2 a:hover{color:var(--accent)}
+.postcard-desc{color:var(--muted);font-size:15px}
+.postcard-more{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--accent)}
+.post{padding:44px 0 60px}
+.post-head{max-width:760px;margin:0 auto;padding-inline:22px}
+.post-head h1{font-size:clamp(23px,3.4vw,33px);margin-top:12px;line-height:1.3}
+.post-meta{color:var(--muted-2);font-size:12.5px;margin-top:14px}
+.article{max-width:760px;margin:0 auto;padding:26px 22px 0;font-size:17px;line-height:1.95}
+.article .sc-article{max-width:none;background:transparent;color:var(--ink);padding:0;border-radius:0;font:inherit;line-height:inherit;text-align:start}
+.article h2{font-size:clamp(19px,2.4vw,23px);color:var(--ink);margin:34px 0 10px;line-height:1.4}
+.article h3{font-size:17px;color:var(--ink);margin:24px 0 8px}
+.article p{margin:0 0 16px;color:var(--muted)}
+.article ul,.article ol{margin:0 0 18px;padding-inline-start:22px;color:var(--muted)}
+.article li{margin:0 0 8px}
+.article strong,.article b{color:var(--ink)}
+.article blockquote{margin:24px 0;padding:14px 18px;border-inline-start:3px solid var(--accent);background:var(--bg-soft);font-weight:600;color:var(--ink)}
+.article a{color:var(--accent)}
+.article .sc-sep{border:0;border-top:1px solid var(--line);margin:40px 0 30px}
+.article .sc-toc{border:1px solid var(--line);padding:16px 18px;margin:22px 0}
+.article .sc-toc b{display:block;margin-bottom:8px;font-size:15px;color:var(--ink)}
+.article .sc-toc ul{list-style:none;padding:0;margin:0}
+.article .sc-toc li{margin:0 0 6px}
+.article .sc-toc a{text-decoration:none;font-size:15px}
+.article .sc-brands{border:1px solid rgba(18,140,126,.55);padding:16px 18px;margin:28px 0;background:rgba(18,140,126,.08)}
+.article .sc-brands-h{margin:0 0 12px;font-size:16.5px;color:var(--ink)}
+.article .sc-btns{margin:0 0 10px;line-height:2.6}
+.article a.sc-b{display:inline-block;padding:11px 18px;margin:0 8px 8px 0;border:1px solid #128c7e;background:#128c7e;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.article .sc-brands-s{margin:0;font-size:14px;color:var(--muted-2)}
+.article .sc-faq{margin:26px 0}
+.article .sc-faq-hint{font-size:14px;color:var(--muted-2);margin:0 0 14px}
+.article .sc-q{margin:0 0 8px;border:1px solid var(--line);padding:0;background:var(--bg-soft);font-weight:700;font-size:16px}
+.article .sc-q a{display:block;padding:13px 15px;text-decoration:none;color:var(--ink)}
+.article .sc-a{display:none}
+.article .sc-a:target{display:block;border:1px solid #128c7e;padding:13px 15px;margin:0 0 10px;background:rgba(18,140,126,.1)}
+.article .sc-a p{margin:0 0 8px;font-size:15.5px}
+.article .sc-close{font-size:13.5px}
+.article .sc-lang{font-size:14px;margin:0 0 18px;color:var(--muted-2)}
+.article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:start;color:var(--muted)}
+.article th{color:var(--ink);font-weight:600;background:var(--bg-soft)}
+.post-more{max-width:760px;margin:44px auto 0;padding:26px 22px 0;border-top:1px solid var(--line-soft)}
+.post-more ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}
+.post-more li a{font-size:15px;color:var(--muted)}
+.post-more li a:hover{color:var(--ink)}
+.post-back{margin-top:20px}
+.post-back a{font-size:13px;font-weight:600;color:var(--accent)}
+@media(max-width:480px){.article a.sc-b{display:block;margin:0 0 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
