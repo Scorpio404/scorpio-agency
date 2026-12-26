@@ -80,7 +80,9 @@
       '<button class="mo-x" type="button" aria-label="إغلاق">×</button>' +
       '<h3></h3><p></p><a class="mo-cta"></a>';
     box.querySelector('h3').textContent = title;
-    box.querySelector('p').textContent = text;
+    var shortText = document.body.getAttribute('data-pop-short');
+    box.querySelector('p').textContent =
+      (window.innerWidth <= 760 && shortText) ? shortText : text;
     var cta = box.querySelector('.mo-cta');
     cta.href = href;
     cta.textContent = label;
