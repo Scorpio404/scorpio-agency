@@ -89,6 +89,7 @@
     var shown = false;
     function close() {
       box.hidden = true;
+      document.body.classList.remove('has-pop');
       try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
     }
     box.querySelector('.mo-x').addEventListener('click', close);
@@ -101,6 +102,7 @@
       if (window.scrollY / h < 0.55) return;
       shown = true;
       box.hidden = false;
+      document.body.classList.add('has-pop');
       try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
       window.removeEventListener('scroll', onScroll);
     }
