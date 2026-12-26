@@ -9,10 +9,10 @@ image: photographer, licence, and a link to the original file page.
 |---|---|---|---|---|
 | `cars.jpg` | /cars/ | [Capinghem rue poincare vente auto.jpg](https://commons.wikimedia.org/wiki/File:Capinghem_rue_poincare_vente_auto.jpg) | Velvet | CC BY-SA 4.0 |
 | `parts.jpg` | /parts/ | [Spare parts shop.jpg](https://commons.wikimedia.org/wiki/File:Spare_parts_shop.jpg) | Ikiwaner | CC BY-SA 3.0 |
-| `b2b.jpg` | /b2b/ | [WMUK office - meeting room.jpg](https://commons.wikimedia.org/wiki/File:WMUK_office_-_meeting_room.jpg) | Mike Peel (www.mikepeel.net) | CC BY-SA 4.0 |
-| `real-estate.jpg` | /real-estate/ | [Egypt, Alexandria.jpg](https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| `b2b.jpg` | /b2b/ and /en/b2b/ | [Modern office space featuring a desk, chairs, and plants.jpg](https://commons.wikimedia.org/wiki/File:Modern_office_space_featuring_a_desk,_chairs,_and_plants.jpg) | Shixart1985 | CC BY 2.0 |
+| `real-estate.jpg` | /real-estate/ and /en/real-estate/ | [Al Khartoum Square in Alexandria - residential towers.jpg](https://commons.wikimedia.org/wiki/File:Al_Khartoum_Square_in_Alexandria_-_residential_towers.jpg) | Marsupium | CC BY 4.0 |
 | `chemicals.jpg` | /chemicals/ | [Shelves stocked with boxes and carts in a spacious warehouse environment during daylight hours.jpg](https://commons.wikimedia.org/wiki/File:Shelves_stocked_with_boxes_and_carts_in_a_spacious_warehouse_environment_during_daylight_hours.jpg) | Shixart1985 | CC BY 2.0 |
-| `medical-clinics.jpg` | /medical-clinics/ | [A One Medical clinic in Bethesda, Maryland 01.jpg](https://commons.wikimedia.org/wiki/File:A_One_Medical_clinic_in_Bethesda,_Maryland_01.jpg) | Harrison Keely | CC BY 4.0 |
+| `medical-clinics.jpg` | /medical-clinics/ and /en/medical-clinics/ | [Bright and modern medical office.jpg](https://commons.wikimedia.org/wiki/File:Bright_and_modern_medical_office.jpg) | Shixart1985 | CC BY 2.0 |
 
 ## Licence texts
 
@@ -36,3 +36,7 @@ What these licences require, in short:
 
 The images were downloaded on 26 December 2026. No image was cropped or retouched beyond
 resizing and JPEG re-encoding.
+
+Rule applied to every image on the site: no third-party logo, brand name or trade mark may be
+visible in an illustration, and no identifiable face. Three photographs were replaced on
+26 December 2026 for that reason (the b2b, real-estate and medical-clinics images).
