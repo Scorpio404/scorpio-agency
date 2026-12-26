@@ -57,31 +57,33 @@
   /* ---------- 3. floating WhatsApp, per-page message ---------- */
   function floater() {
     if (document.querySelector('.wa-float')) return;
-    var msg = document.body.getAttribute('data-wa') || 'السلام عليكم سكوربيو، عايز أعرف تفاصيل الشغل';
+    var EN = (document.documentElement.lang || '').slice(0, 2).toLowerCase() === 'en';
+    var msg = document.body.getAttribute('data-wa') || (EN ? 'Hello Scorpio, I would like to know more about your work' : 'السلام عليكم سكوربيو، عايز أعرف تفاصيل الشغل');
     var a = document.createElement('a');
     a.className = 'wa-float';
     a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
-    a.setAttribute('aria-label', 'كلمني على واتساب');
-    a.innerHTML = '<span aria-hidden="true">✆</span><span>واتساب</span>';
+    a.setAttribute('aria-label', EN ? 'Message me on WhatsApp' : 'كلمني على واتساب');
+    a.innerHTML = '<span aria-hidden="true">✆</span><span>' + (EN ? 'WhatsApp' : 'واتساب') + '</span>';
     document.body.appendChild(a);
   }
 
   /* ---------- 4. one light pop-up per session, never on load ---------- */
   function popup() {
     var KEY = 'scorpio-pop';
+    var EN = (document.documentElement.lang || '').slice(0, 2).toLowerCase() === 'en';
     try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
     var href = document.body.getAttribute('data-pop-href') || '#pricing';
-    var title = document.body.getAttribute('data-pop-title') || 'عايز تعرف التكلفة؟';
-    var text = document.body.getAttribute('data-pop-text') || 'السعر بيتحدد حسب المتطلبات. ابدأ من 4,500 جنيه لصفحة تخصص واحدة وملف جوجل.';
-    var label = document.body.getAttribute('data-pop-label') || 'شوف التفاصيل';
+    var title = document.body.getAttribute('data-pop-title') || (EN ? 'Want to know the cost?' : 'عايز تعرف التكلفة؟');
+    var text = document.body.getAttribute('data-pop-text') || (EN ? 'Price depends on scope. From EGP 4,500 for one specialty page and a Google Business Profile.' : 'السعر بيتحدد حسب المتطلبات. ابدأ من 4,500 جنيه لصفحة تخصص واحدة وملف جوجل.');
+    var label = document.body.getAttribute('data-pop-label') || (EN ? 'See details' : 'شوف التفاصيل');
 
     var box = document.createElement('div');
     box.className = 'mo-pop';
     box.setAttribute('role', 'complementary');
-    box.setAttribute('aria-label', 'عرض');
+    box.setAttribute('aria-label', EN ? 'Offer' : 'عرض');
     box.hidden = true;
     box.innerHTML =
-      '<button class="mo-x" type="button" aria-label="إغلاق">×</button>' +
+      '<button class="mo-x" type="button" aria-label="' + (EN ? 'Close' : 'إغلاق') + '">×</button>' +
       '<h3></h3><p></p><a class="mo-cta"></a>';
     box.querySelector('h3').textContent = title;
     var shortText = document.body.getAttribute('data-pop-short');
