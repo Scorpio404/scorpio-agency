@@ -53,4 +53,36 @@
   <url><loc>https://scorpio404.github.io/scorpio-agency/en/b2b/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/b2b/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/b2b/"/></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/en/medical-clinics/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/medical-clinics/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/medical-clinics/"/></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/en/real-estate/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/real-estate/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/real-estate/"/></url>
+  <url>
+    <loc>https://scorpio404.github.io/scorpio-agency/services/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/services/"/>
+  </url>
+  <url>
+    <loc>https://scorpio404.github.io/scorpio-agency/presentations/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
+  </url>
+  <url>
+    <loc>https://scorpio404.github.io/scorpio-agency/social-media/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
+  </url>
+  <url>
+    <loc>https://scorpio404.github.io/scorpio-agency/branding/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
+  </url>
 </urlset>
