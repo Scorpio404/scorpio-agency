@@ -18,8 +18,12 @@
           io.unobserve(e.target);
         }
       });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.02 });
+    var vh = window.innerHeight || 800;
     for (var i = 0; i < nodes.length; i++) {
+      /* a section taller than the screen can never reach a visibility
+         threshold, so it is left alone and stays readable */
+      if (nodes[i].getBoundingClientRect().height > vh * 1.6) continue;
       nodes[i].classList.add('mo');
       io.observe(nodes[i]);
     }
