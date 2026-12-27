@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>إتمام الشراء | باكيت سكوربيو للتسويق</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">سكوربيو<span>.</span></a>
+    <nav>
+      <a href="index.html">تفاصيل الباكيت</a>
+      <a href="index.html#faq">أسئلة شائعة</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap" style="padding-top:52px">
+  <div class="eyebrow">خطوة واحدة ويوصلك الباكيت</div>
+  <h1 style="font-size:34px">إتمام الشراء</h1>
+  <p class="lead">الدفع تحويل على محفظة موبايل. مفيش تسجيل حساب، ومفيش بيانات كارت، ومفيش اشتراك بيتجدد.</p>
+
+  <div class="pay-card">
+    <h2 style="font-size:21px;margin:0 0 4px">1. حول 499 جنيه</h2>
+    <p class="sub" style="margin-bottom:0">المبلغ كامل مرة واحدة، ومفيش رسوم إضافية من عندنا.</p>
+
+    <div class="wallet">
+      <div>
+        <div class="label">محفظة أورنج كاش</div>
+        <div class="num" id="wallet">01212030491</div>
+      </div>
+      <button class="copy" id="copyBtn" type="button">انسخ الرقم</button>
+    </div>
+    <p style="color:var(--muted);font-size:14px;margin:10px 0 0">
+      راجع الرقم حرف بحرف قبل ما تأكد التحويل. لو ظهر لك اسم مختلف على المحفظة، متحولش وابعتلي الأول.
+    </p>
+  </div>
+
+  <div class="pay-card">
+    <h2 style="font-size:21px;margin:0 0 4px">2. ابعت إثبات التحويل</h2>
+    <p class="sub" style="margin-bottom:14px">صورة التحويل أو رقم العملية، ومعاها البيانات دي:</p>
+    <ul style="color:var(--muted);margin:0;padding-inline-start:20px">
+      <li>الاسم اللي هيوصلك عليه الباكيت</li>
+      <li>البريد الإلكتروني اللي هيوصلك عليه</li>
+      <li>صورة إشعار التحويل</li>
+    </ul>
+    <p style="margin:18px 0 0">
+      على البريد: <a href="mailto:scorpio0agency@gmail.com" style="color:var(--accent)">scorpio0agency@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="pay-card">
+    <h2 style="font-size:21px;margin:0 0 4px">3. استلم الملفات</h2>
+    <p class="sub" style="margin-bottom:0">
+      بعد التأكد من التحويل، بيوصلك رابط تحميل فيه السبعة ملفات بصيغة Word و Excel و PDF.
+      خلال 24 ساعة من تأكيد التحويل.
+    </p>
+  </div>
+
+  <div class="note" style="margin-bottom:34px">
+    <b>الاسترداد:</b> عندك 7 أيام من الاستلام. لو الملفات مش زي الوصف، ابعتلي وترجع فلوسك كاملة.
+    <br><b>قبل ما تحول:</b> الباكيت أدوات تنظيم وكتابة، ومفيش فيه وعد بأرقام مبيعات.
+  </div>
+
+  <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px">
+    <a class="btn ghost" href="index.html">رجوع لتفاصيل الباكيت</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div>سكوربيو · الإسكندرية، مصر</div>
+    <div><a href="../">الموقع الرئيسي</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copyBtn'), w=document.getElementById('wallet');
+  if(!b||!w) return;
+  b.addEventListener('click',function(){
+    var t=w.textContent.trim();
+    var done=function(){b.textContent='اتنسخ';setTimeout(function(){b.textContent='انسخ الرقم';},1800);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done);}
+    else{var r=document.createRange();r.selectNodeContents(w);var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');}catch(e){}done();}
+  });
+})();
+</script>
+</body>
+</html>
