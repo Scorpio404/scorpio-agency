@@ -88,6 +88,13 @@
 }
 </script>
 <meta name="google-site-verification" content="Ed3l_J0Da6jRx11nNCAJb7e7q8KUe94ldj7M0f_on6k" />
+<style>
+.vid{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line-soft);background:var(--bg-soft);padding:18px;text-decoration:none;color:inherit}
+.vid:hover,.vid:focus-visible{border-color:var(--accent)}
+.vid .tag{align-self:flex-start;font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--accent);border:1px solid var(--accent);padding:2px 6px}
+.vid .vt{font-size:15px;font-weight:600;line-height:1.6}
+.vid .vm{font-size:13px;font-weight:600;color:var(--accent);margin-top:auto}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -837,13 +844,55 @@
 </script>
   </section>
 
+<section class="sec" id="videos">
+  <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Published videos</p>
+        <h2>Six videos live on the Scorpio channel</h2>
+        <p class="intro">One long video and five shorts, published under Scorpio Agency on YouTube. Each card opens the video in a new tab, with no embedded player.</p>
+      </div>
+    <div class="wall">
+      <a class="vid" href="https://youtu.be/yL0AUiw_F7g" target="_blank" rel="noopener">
+        <span class="tag">Long video</span>
+        <span class="vt">٢٠٠ جنيه إعلان ممول: ليه بتضيع في ٣ أيام</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+      <a class="vid" href="https://youtu.be/oZZtgi1SBQo" target="_blank" rel="noopener">
+        <span class="tag">Short</span>
+        <span class="vt">كل جنيه في إعلانك ليه شغلانة واحدة</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+      <a class="vid" href="https://youtu.be/f68h9KAkX3M" target="_blank" rel="noopener">
+        <span class="tag">Short</span>
+        <span class="vt">إعلانك ٣ سطور. لو زودت سطر خسرت العميل</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+      <a class="vid" href="https://youtu.be/uvO_2zl9gic" target="_blank" rel="noopener">
+        <span class="tag">Short</span>
+        <span class="vt">٢٠٠ جنيه في يوم واحد؟ غلط</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+      <a class="vid" href="https://youtu.be/zgvUfjZ7TCc" target="_blank" rel="noopener">
+        <span class="tag">Short</span>
+        <span class="vt">٣ حاجات بتوقف إعلانك قبل ما يشتغل</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+      <a class="vid" href="https://youtu.be/0yau6qrmrgg" target="_blank" rel="noopener">
+        <span class="tag">Short</span>
+        <span class="vt">مشاهدات كتير ورسايل صفر؟</span>
+        <span class="vm">Watch on YouTube ↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="sec bgimg" id="work">
       <div class="bg" aria-hidden="true"><img src="../assets/bg/print-1600.webp" alt="" width="1600" height="686" loading="lazy" decoding="async"></div>
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Our work</p>
         <h2>The wall: twelve pieces</h2>
-        <p class="intro">Twelve pieces on the same ground and the same rules. Eight are real work on a brand that exists; four are marked «Sample» and built on an invented brand — not client work, and not a client result.</p>
+        <p class="intro">Twelve pieces on the same ground and the same rules. The published videos come first, then eight pieces of real work on a brand that exists; the four marked «Sample» are built on an invented brand and listed last. Not client work, and not a client result.</p>
       </div>
       <div class="wall">
         <figure class="piece">
@@ -866,10 +915,6 @@
           <img src="../assets/work/05-carousel-ads.webp" alt="Carousel cover: ads that spend and do not convert" width="640" height="640" loading="lazy" decoding="async">
           <figcaption><span class="ptitle">Carousel: ads</span><span class="pdesc">Spending on ads and not knowing what they bring?</span></figcaption>
         </figure>
-        <figure class="piece sample">
-          <img src="../assets/work/06-reel-sample.webp" alt="A reel frame: good stock and sales still flat" width="640" height="640" loading="lazy" decoding="async">
-          <figcaption><span class="badge">Sample</span><span class="ptitle">Reel</span><span class="pdesc">A reel from first idea to last frame: script, image, edit, 9:16 format.</span></figcaption>
-        </figure>
         <figure class="piece">
           <img src="../assets/work/07-post-parts.webp" alt="Post: you are not selling a spare part" width="640" height="640" loading="lazy" decoding="async">
           <figcaption><span class="ptitle">Post: you are not selling a spare part</span><span class="pdesc">This line is said in every spare parts shop, ten times a day.</span></figcaption>
@@ -881,6 +926,10 @@
         <figure class="piece">
           <img src="../assets/work/09-carousel-market.webp" alt="Carousel cover: 11.05 million vehicles" width="640" height="640" loading="lazy" decoding="async">
           <figcaption><span class="ptitle">Carousel: the market</span><span class="pdesc">11.05 million licensed vehicles in Egypt, per CAPMAS.</span></figcaption>
+        </figure>
+        <figure class="piece sample">
+          <img src="../assets/work/06-reel-sample.webp" alt="A reel frame: good stock and sales still flat" width="640" height="640" loading="lazy" decoding="async">
+          <figcaption><span class="badge">Sample</span><span class="ptitle">Reel</span><span class="pdesc">A reel from first idea to last frame: script, image, edit, 9:16 format.</span></figcaption>
         </figure>
         <figure class="piece sample">
           <img src="../assets/work/10-store-sample.webp" alt="Spare parts store page: wholesale and retail" width="640" height="640" loading="lazy" decoding="async">
