@@ -348,3 +348,9 @@ ul{margin:0;padding:0;list-style:none}
     linear-gradient(180deg, rgba(10,11,13,.72) 0%, rgba(10,11,13,.86) 52%, rgba(10,11,13,.96) 100%)}
   .sec.bgimg>.bg img{opacity:.34}
 }
+
+@media(max-width:760px){
+  .nav{gap:7px}
+  .nav a{font-size:11.5px;letter-spacing:0}
+  .head-in{gap:8px}
+}
