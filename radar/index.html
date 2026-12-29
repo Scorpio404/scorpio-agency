@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>رادار سكوربيو — رصد المنافسين وأفكار المحتوى</title>
 <style>
 :root{--navy:#0A1830;--navy2:#0F2444;--line:#1E3A66;--gold:#C9A24A;--gold2:#E7C878;--txt:#E9EDF5;--mut:#9FB0C9}
@@ -27,7 +28,7 @@ nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
 .lbl.gold{color:var(--gold2)}
 .plist{margin:0;padding-inline-start:20px}
 .plist li{margin:6px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(520px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(520px,100%),1fr));gap:20px}
 .card{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
 .chead h3{margin:0;font-size:22px}
 .cmeta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
@@ -52,6 +53,19 @@ nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
 footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:13px}
 footer b{color:var(--gold2)}
 .wk{display:inline-block;margin-top:10px;color:var(--gold2);text-decoration:none;border:1px solid var(--gold);border-radius:8px;padding:7px 14px;font-weight:700}
+
+@media (max-width:640px){
+  .wrap{padding:22px 14px 54px}
+  h1{font-size:25px;line-height:1.35}
+  .sub{font-size:14.5px}
+  .kicker{font-size:11px;letter-spacing:.16em}
+  .chips{gap:8px;margin-top:14px}
+  .chip{font-size:12px;padding:5px 11px}
+  .chip b{font-size:13px}
+  nav.tabs{gap:6px;margin:18px 0 16px}
+  .tab{font-size:12.5px;padding:7px 11px}
+  .card{padding:16px 14px}
+}
 </style>
 </head>
 <body>
