@@ -1,0 +1,56 @@
+/* ============================================================
+   SCORPIO — design tokens  (single source of truth)
+   v1.0 · Dec 2026 · shared by the site, the blog theme and all social templates
+   ============================================================ */
+:root{
+  /* --- colour --- */
+  --ink:#0A0B0D;          /* ground for brand moments */
+  --coal:#0E1014;         /* cards / raised surfaces on ink */
+  --bone:#F5F2EC;         /* paper ground for reading */
+  --ember:#F2603A;        /* accent — 6.1:1 on ink */
+  --ember-deep:#C2411F;   /* accent for text on paper — 4.62:1 */
+  --ash:#A8A49E;          /* secondary text on ink — 7.94:1 */
+  --ash-2:#8B8781;        /* meta on ink — 5.51:1 */
+  --graphite:#5A5751;     /* secondary text on paper — 6.44:1 */
+  --line-dark:rgba(245,242,236,.14);
+  --line-dark-soft:rgba(245,242,236,.07);
+  --line-paper:rgba(10,11,13,.14);
+  --line-paper-soft:rgba(10,11,13,.07);
+
+  /* --- type --- */
+  --font-ar:"Cairo","Noto Sans Arabic",system-ui,sans-serif;
+  --font-la:"Inter","Segoe UI",system-ui,sans-serif;
+  --fs-meta:13px; --fs-body:17px; --fs-lead:20px; --fs-h3:24px;
+  --fs-h2:32px; --fs-h1:44px; --fs-display:64px;
+  --lh-body:1.8; --lh-head:1.3; --lh-tight:1.15;
+
+  /* --- space (4px base) --- */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px;
+  --s7:48px; --s8:64px; --s9:96px; --s10:128px;
+
+  /* --- form --- */
+  --radius:0;             /* square corners are part of the identity */
+  --border:1px solid var(--line-paper);
+  --max:1120px;
+  --measure:68ch;         /* reading measure, Arabic */
+
+  /* --- motion --- */
+  --t-fast:150ms ease; --t-base:220ms ease;
+}
+
+/* surfaces */
+.surface-ink{background:var(--ink);color:var(--bone)}
+.surface-paper{background:var(--bone);color:var(--ink)}
+
+/* type roles */
+.t-eyebrow{font-family:var(--font-ar);font-size:var(--fs-meta);font-weight:600;color:var(--ember)}
+.t-display{font-family:var(--font-ar);font-weight:700;font-size:var(--fs-display);line-height:var(--lh-tight)}
+.t-h1{font-family:var(--font-ar);font-weight:700;font-size:var(--fs-h1);line-height:var(--lh-head)}
+.t-h2{font-family:var(--font-ar);font-weight:700;font-size:var(--fs-h2);line-height:var(--lh-head)}
+.t-body{font-family:var(--font-ar);font-size:var(--fs-body);line-height:var(--lh-body);max-width:var(--measure)}
+.t-meta{font-family:var(--font-ar);font-size:var(--fs-meta);line-height:1.6;color:var(--graphite)}
+
+/* signature details */
+.tick{width:10px;height:10px;background:var(--ember);display:inline-block}
+.rule{height:2px;background:var(--ember);width:56px}
+.rule-full{height:1px;background:var(--line-paper)}
