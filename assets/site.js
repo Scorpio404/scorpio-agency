@@ -22,4 +22,10 @@
     if(p){ q.value=p; term=p; apply(); }
     q.addEventListener('input', function(){ term=q.value.trim(); apply(); });
   }
+
+  var h=(location.hash||'').replace('#','');
+  if(h){
+    var ch=chips.filter(function(c){return c.dataset.t===h;})[0];
+    if(ch){ topic=h; chips.forEach(function(c){c.setAttribute('aria-pressed', c===ch?'true':'false');}); apply(); }
+  }
 })();
