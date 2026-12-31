@@ -80,6 +80,12 @@ footer b{color:var(--gold2)}
 .numcard .nv{color:var(--gold2);font-size:22px;font-weight:900;line-height:1.2}
 .numcard .nl{color:var(--txt);font-size:14px;margin-top:4px}
 .numcard .ns{color:var(--mut);font-size:12px;margin-top:6px}
+
+.rform{margin-top:14px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:10px}
+.rform label{display:block;color:var(--mut);font-size:13px;margin-bottom:10px}
+.rform input,.rform textarea{display:block;width:100%;margin-top:6px;background:#0A1830;border:1px solid var(--line);border-radius:9px;padding:11px 12px;color:var(--txt);font-family:inherit;font-size:15px}
+.rform input:focus,.rform textarea:focus{outline:none;border-color:var(--gold)}
 </style>
 </head>
 <body>
@@ -120,7 +126,25 @@ footer b{color:var(--gold2)}
       <a class="cta-btn wa" href="https://wa.me/201212030491" target="_blank" rel="noopener">واتساب 01212030491</a>
       <a class="cta-btn mail" href="mailto:scorpio0agency@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A">إيميل</a>
     </div>
-    <div style="color:var(--mut);font-size:13px;margin-top:10px">ابعتلنا على واتساب 01212030491 أو إيميل scorpio0agency@gmail.com وقوللنا: اسم البيزنس، المجال، المدينة، ولينك صفحتك — وإحنا نعمل التقرير ونبعتهولك.</div></div>
+    
+    <form class="rform" action="https://formsubmit.co/scorpio0agency@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="رادار سكوربيو — طلب تقرير جديد">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://scorpio404.github.io/scorpio-agency/radar/#thanks">
+      <div class="fgrid">
+        <label>الاسم<input type="text" name="الاسم" required></label>
+        <label>المجال<input type="text" name="المجال" required placeholder="مطاعم / عيادات / أثاث / قطع غيار / غير ذلك"></label>
+        <label>اسم البيزنس<input type="text" name="اسم البيزنس" required></label>
+        <label>الإيميل<input type="email" name="الإيميل" required></label>
+        <label>الموبايل (واتساب)<input type="tel" name="الموبايل" required></label>
+      </div>
+      <label class="wide">تفاصيل عن البيزنس (المدينة، لينك الصفحة، بتبيع إيه، وأهم حاجة عايز تعرفها)<textarea name="تفاصيل" rows="3" required></textarea></label>
+      <label class="wide">مين منافسينك في نظرك؟<textarea name="منافسينك" rows="2"></textarea></label>
+      <button type="submit" class="cta-btn" style="border:0;cursor:pointer;margin-top:6px">ابعت — والتقرير يوصلك</button>
+    </form>
+    <div id="thanks" style="display:none"></div>
+<div style="color:var(--mut);font-size:13px;margin-top:10px">ابعتلنا على واتساب 01212030491 أو إيميل scorpio0agency@gmail.com وقوللنا: اسم البيزنس، المجال، المدينة، ولينك صفحتك — وإحنا نعمل التقرير ونبعتهولك.</div></div>
   </div>
 </header>
 <nav class="tabs"><button class="tab active" data-t="food">مطاعم وكافيهات<span class="cnt">5</span></button><button class="tab" data-t="clinics">عيادات ومراكز طبية<span class="cnt">5</span></button><button class="tab" data-t="parts">قطع غيار سيارات<span class="cnt">5</span></button><button class="tab" data-t="furniture">معارض أثاث<span class="cnt">5</span></button></nav>
