@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enquiry chatbot for your business — Scorpio Agency</title>
+<style>
+:root{--ink:#0b0b0b;--muted:#6b6b6b;--line:#e5e5e5;--brand:#FF5A1F;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{background:var(--ink);color:#fff;padding:18px 0}
+.logo{font-weight:800;letter-spacing:3px;font-size:14px}.logo span{color:var(--brand)}
+.hero{padding:60px 0 34px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--brand);font-weight:700;letter-spacing:2px;font-size:12px;margin-bottom:14px}
+h1{font-size:42px;line-height:1.14;letter-spacing:-1px;margin-bottom:16px}
+.lead{font-size:19px;color:var(--muted);max-width:640px}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+h2{font-size:25px;margin-bottom:16px;letter-spacing:-.4px}
+.tiers{display:flex;gap:16px;flex-wrap:wrap}
+.tier{flex:1 1 280px;border:1px solid var(--line);border-radius:8px;padding:22px}
+.tier.hot{border:2px solid var(--brand)}
+.price{font-size:34px;font-weight:800;letter-spacing:-1px}.price small{font-size:12px;color:var(--muted);font-weight:600}
+.tier h3{font-size:18px;margin-bottom:2px}
+.who{font-size:13px;color:var(--muted);margin-bottom:12px}
+li{font-size:14px;padding:5px 0 5px 20px;position:relative;list-style:none;border-bottom:1px dashed #f2f2f2}
+li:before{content:"";position:absolute;left:0;top:12px;width:7px;height:7px;background:var(--brand);border-radius:2px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#fafafa;font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
+.cta{background:var(--ink);color:#fff;padding:38px 0}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:5px;margin-top:8px}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+/* demo */
+.demo{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.demotext{flex:1 1 300px}
+.bot{flex:0 0 360px;border:1px solid #ddd;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.bothead{background:#1b1b1b;color:#fff;padding:12px 14px;font-size:13px;display:flex;gap:10px;align-items:center}
+.dot{width:9px;height:9px;border-radius:50%;background:#39d353}
+.botbody{height:320px;overflow-y:auto;padding:14px;background:#fafafa;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:85%;padding:9px 12px;border-radius:12px;font-size:13.5px;line-height:1.45}
+.bot .msg{background:#fff;border:1px solid #e6e6e6;align-self:flex-start;border-bottom-left-radius:3px}
+.me{background:#FF5A1F;color:#fff;align-self:flex-end;border-bottom-right-radius:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-top:1px solid #eee;background:#fff}
+.chip{border:1px solid #ddd;background:#fff;border-radius:14px;padding:6px 11px;font-size:12px;cursor:pointer}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.botinput{display:flex;border-top:1px solid #eee}
+.botinput input{flex:1;border:0;padding:12px;font-size:13px;outline:none}
+.botinput button{border:0;background:var(--brand);color:#fff;padding:0 16px;font-weight:700;cursor:pointer}
+.tag{font-size:11px;color:var(--muted);text-align:center;padding:6px;background:#fff;border-top:1px solid #f0f0f0}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">SCORPIO <span>AGENCY</span></div></div></header>
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">ENQUIRY CHATBOT · SETUP</div>
+    <h1>Your business answers every question, at 2am.</h1>
+    <p class="lead">A chatbot on your website, WhatsApp or Messenger that answers the questions you answer every day, asks the qualifying questions, and passes the good leads to a person.</p>
+  </div>
+
+  <section>
+    <h2>Try it. This is the demo.</h2>
+    <div class="demo">
+      <div class="demotext">
+        <p>The bot below is a demo for a restaurant. Ask it about opening hours, the menu, bookings, delivery or allergies. It answers from the venue's own information, asks what it needs to qualify a booking, and hands over to a human when it should.</p>
+        <p>Your version is built on your menu, your prices, your hours and your policies. The same flow, your content.</p>
+        <p class="note"><b>How this demo works, plainly:</b> it runs on a small scripted knowledge base, not a language model. It matches what you type to a fixed set of answers. That is enough to show the flow — the questions, the qualification, the handover — and it is what we put on this page so nobody is surprised later. In a paid setup the bot is built on your own material, and you approve every answer category before it goes live.</p>
+      </div>
+      <div class="bot">
+        <div class="bothead"><span class="dot"></span> Mario's Kitchen — demo bot</div>
+        <div class="botbody" id="body"></div>
+        <div class="chips" id="chips"></div>
+        <div class="botinput"><input id="inp" placeholder="Type a question…" autocomplete="off"><button id="send">Send</button></div>
+        <div class="tag">Demo · scripted knowledge base, not a language model · Scorpio Agency</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three setups</h2>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Starter</h3><div class="price">$300 <small>/ EGP 8,000</small></div>
+        <div class="who">One channel, the questions you answer most.</div>
+        <ul>
+          <li>1 channel: website widget, WhatsApp or Messenger</li>
+          <li>Up to 30 question and answer pairs, written with you</li>
+          <li>Lead capture: name, contact, what they want</li>
+          <li>Handover to a human with the conversation attached</li>
+          <li>Setup in 5 business days</li>
+          <li>1 revision round · 14 days of support</li>
+        </ul>
+      </div>
+      <div class="tier hot">
+        <h3>Pro</h3><div class="price">$600 <small>/ EGP 15,000</small></div>
+        <div class="who">Two channels and real qualification.</div>
+        <ul>
+          <li>2 channels</li>
+          <li>Up to 80 question and answer pairs</li>
+          <li>Qualifying questions: service, timing, budget range, location</li>
+          <li>Booking link or calendar handover</li>
+          <li>Every lead written to a sheet or your CRM</li>
+          <li>Setup in 7 business days</li>
+          <li>2 revision rounds · 30 days of support</li>
+        </ul>
+      </div>
+      <div class="tier">
+        <h3>Full</h3><div class="price">$1,000 <small>/ EGP 25,000</small></div>
+        <div class="who">All channels, your documents, two languages.</div>
+        <ul>
+          <li>3 channels</li>
+          <li>Answers built from your own documents, menus and price lists</li>
+          <li>English and Arabic</li>
+          <li>Human handover with the full transcript</li>
+          <li>Monthly retraining for the first month</li>
+          <li>Setup in 10 business days</li>
+          <li>4 revision rounds · 60 days of support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What the bot does, and what it does not</h2>
+    <table>
+      <tr><th>It does</th><th>It does not</th></tr>
+      <tr><td>Answers your repeat questions in seconds, any hour</td><td>Make a final decision on a booking, a price exception or a complaint</td></tr>
+      <tr><td>Asks the qualifying questions you would ask</td><td>Promise a result, a discount or a delivery time you did not set</td></tr>
+      <tr><td>Collects name, contact and intent, then hands over to a person</td><td>Replace your team on the phone</td></tr>
+      <tr><td>Writes every conversation down for your follow-up</td><td>Invent an answer. When it does not know, it says so and passes it on</td></tr>
+    </table>
+    <p class="note">The final decision stays with a human. The bot's job is to answer, qualify and route.</p>
+  </section>
+
+  <section>
+    <h2>How it is set up</h2>
+    <table>
+      <tr><th>Step</th><th>What happens</th><th>Who does it</th></tr>
+      <tr><td>1</td><td>We collect your questions, prices, hours and policies</td><td>You send, we write the answers</td></tr>
+      <tr><td>2</td><td>You approve every answer category before it goes live</td><td>You approve</td></tr>
+      <tr><td>3</td><td>We install it on your channel and test 20 real conversations</td><td>We install and test</td></tr>
+      <tr><td>4</td><td>Live, with the handover address set to your inbox or number</td><td>Both</td></tr>
+    </table>
+    <p class="note">Payment is handled by a third-party checkout. We never ask for your passwords or card details; channel access is granted by you, per channel.</p>
+  </section>
+</div>
+<div class="cta"><div class="wrap">
+  <h2>See it on your own questions</h2>
+  <p style="color:#bbb">Send us five questions your customers ask every week. We send back the answers the bot would give, before you pay anything.</p>
+  <a class="btn" href="mailto:scorpio0agency@gmail.com?subject=Chatbot%20setup">Email us</a>
+  <p class="note" style="color:#777">Scorpio Agency · Alexandria, Egypt · scorpio0agency@gmail.com</p>
+</div></div>
+<script>
+var KB=[
+ {k:["hour","open","close","time","when"],a:"We are open Tuesday to Sunday, 12:00 to 23:00. Closed on Mondays."},
+ {k:["menu","dish","food","eat","serve","what do you"],a:"Grilled plates, pasta and mezze. The full menu with prices is on the site — I can send the link, or take your booking now."},
+ {k:["book","table","reserve","reservation"],a:"Happy to book you in. How many people, and which day?",q:"book"},
+ {k:["deliver","delivery","takeaway","take away","order"],a:"Yes, delivery within 5 km, and pickup from the counter. Which area are you in?"},
+ {k:["price","cost","how much","expensive"],a:"Main plates run 180 to 420 EGP, mezze from 90. I can send the full price list."},
+ {k:["allerg","gluten","vegan","vegetarian","nut"],a:"We handle nuts, gluten and dairy in the same kitchen. Tell me what to avoid and I will flag it for the kitchen before your visit."},
+ {k:["park","parking","car"],a:"Street parking after 7pm, and a paid lot 80m away on the same street."},
+ {k:["where","location","address","find you"],a:"14 El Geish Road, Alexandria — second floor, above the pharmacy."},
+ {k:["job","hiring","work","vacancy"],a:"I do not handle hiring. I will pass your details to the manager, who replies within two days."},
+ {k:["hello","hi","hey","salam"],a:"Hello. Ask me about hours, the menu, bookings or delivery."}
+];
+var body=document.getElementById('body'),inp=document.getElementById('inp'),chips=document.getElementById('chips');
+var lead={};
+function add(t,me){var d=document.createElement('div');d.className='msg '+(me?'me':'');d.textContent=t;body.appendChild(d);body.scrollTop=body.scrollHeight;}
+function bot(t){setTimeout(function(){add(t,false);},350);}
+function answer(text){
+  var t=text.toLowerCase(),hit=null;
+  for(var i=0;i<KB.length;i++){for(var j=0;j<KB[i].k.length;j++){if(t.indexOf(KB[i].k[j])>-1){hit=KB[i];break;}}if(hit)break;}
+  if(lead.q==='book'){
+    if(!lead.size&&/(\d+)/.test(t)){lead.size=t.match(/\d+/)[0];bot("Table for "+lead.size+". Which day and time?");return;}
+    if(lead.size&&!lead.when){lead.when=text;bot("Got it — "+lead.size+" people, "+lead.when+". Can I take a name and a phone number?");lead.q='name';return;}
+  }
+  if(lead.q==='name'){
+    lead.name=text;bot("Thanks. And a phone number so the team can confirm?");lead.q='phone';return;
+  }
+  if(lead.q==='phone'){
+    lead.phone=text;
+    bot("Booked as a request: "+lead.size+" people, "+lead.when+", under "+lead.name+". The team confirms by phone within 30 minutes. Anything else?");
+    lead.q=null;return;
+  }
+  if(hit){bot(hit.a);if(hit.q){lead.q=hit.q;}return;}
+  bot("I do not want to guess on that one. I will pass your question to the team — they answer within the hour during opening times. What is the best number for them?");
+}
+function send(){var v=inp.value.trim();if(!v)return;add(v,true);inp.value='';answer(v);}
+document.getElementById('send').onclick=send;
+inp.addEventListener('keydown',function(e){if(e.key==='Enter')send();});
+var qs=["Opening hours","Book a table","Delivery","Do you have vegan options?","Where are you?"];
+qs.forEach(function(q){var b=document.createElement('button');b.className='chip';b.textContent=q;b.onclick=function(){add(q,true);answer(q);};chips.appendChild(b);});
+add("Hi — I am the demo bot for Mario's Kitchen. Ask me anything, or tap a question below.",false);
+</script>
+</body>
+</html>
