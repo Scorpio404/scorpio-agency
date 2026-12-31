@@ -69,6 +69,17 @@ footer b{color:var(--gold2)}
   .tab{font-size:12.5px;padding:7px 11px}
   .card{padding:16px 14px}
 }
+
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.cta-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:15px;border-radius:10px;padding:12px 18px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0A1830}
+.cta-btn.wa{background:linear-gradient(180deg,#25D366,#128C7E);border-color:#128C7E;color:#fff}
+.cta-btn.mail{background:transparent;color:var(--gold2)}
+.cta-btn:hover{filter:brightness(1.06)}
+.numgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:12px;margin:8px 0 4px}
+.numcard{border:1px solid var(--line);background:var(--navy2);border-radius:12px;padding:14px 16px}
+.numcard .nv{color:var(--gold2);font-size:22px;font-weight:900;line-height:1.2}
+.numcard .nl{color:var(--txt);font-size:14px;margin-top:4px}
+.numcard .ns{color:var(--mut);font-size:12px;margin-top:6px}
 </style>
 </head>
 <body>
@@ -84,6 +95,17 @@ footer b{color:var(--gold2)}
     <div class="chip">تاريخ الرصد <b>٢٩ ديسمبر ٢٠٢٦</b></div>
   </div>
 
+  <div class="plays" style="margin-top:6px">
+    <div class="lbl gold">أرقام من تيك توك — مقروءة من الشاشة ٣١ ديسمبر ٢٠٢٦</div>
+    <div class="numgrid">
+      <div class="numcard"><div class="nv">٤.١ مليون</div><div class="nl">مطاعم: عظمتو — «لو حد يعرف يقطع الكبدة اتحداه»</div><div class="ns">@3zamtofood · الإسكندرية · ٥٣ ألف متابع</div></div>
+      <div class="numcard"><div class="nv">٦.٨ مليون</div><div class="nl">عيادات: Rident — «سرعة الزراعة متغنيش عن أهم حاجة»</div><div class="ns">@ridentdentalcenters · ١٤٠.٢ ألف متابع</div></div>
+      <div class="numcard"><div class="nv">١٠.٢ مليون</div><div class="nl">أثاث: حسن للأثاث — «جزامة مرايا لغرفة الأطفال»</div><div class="ns">@hassan_furniture0 · ٨٢.٨ ألف متابع</div></div>
+      <div class="numcard"><div class="nv">٢.٢ مليون</div><div class="nl">قطع غيار: ديف ديف — «كمبروسر دنسو»</div><div class="ns">@def_def_parts · ١٦٠ ألف متابع</div></div>
+    </div>
+    <div style="color:var(--mut);font-size:13px;margin-top:10px">دي مشاهدات البوستات، مش عدد المتابعين. المتابعين بيقولوا حجم الحساب، والمشاهدات بتقول إيه اللي شغال فعلًا — وإحنا بنختار بالمشاهدات. الرصد الكامل ٤ قطاعات و٢٠ حساب في تقرير الرادار.</div>
+  </div>
+
   <div style="border:1px solid var(--gold);background:var(--navy2);border-radius:14px;padding:18px 20px;margin:18px 0 6px">
     <div style="color:var(--gold2);font-weight:700;letter-spacing:.03em;margin-bottom:8px">تقرير رادار مجاني</div>
     <p style="margin:0 0 10px;color:var(--txt);line-height:1.8">بنعمل تقرير مجاني بالكامل لمشروعك: ملفك على جوجل عامل إيه، مين بينافسك على نفس الكلمة، وإيه اللي ناقص عندك. <b>من غير أي فلوس ومن غير أي التزام.</b></p>
@@ -93,7 +115,12 @@ footer b{color:var(--gold2)}
       <li>مين بينافسك على نفس الكلمة اللي عميلك بيدوّر بيها، وإيه اللي بيعمله وإنت لأ.</li>
       <li>أول ٣ حاجات تعملها الأسبوع ده، مرتبة بالأولوية.</li>
     </ul>
-    <div style="color:var(--mut);font-size:14px;line-height:1.9">إزاي تطلبه: اكتب «رادار» في كومنت على أي بوست لينا (جوه الجروبات أو على الصفحة)، أو ابعتلنا رسالة على <a href="https://www.facebook.com/scorpioagency.eg" target="_blank" rel="noopener" style="color:var(--gold2)">صفحتنا على فيسبوك</a> — وهنبعتلك التقرير.</div>
+    <div style="color:var(--mut);font-size:14px;line-height:1.9"><div style="color:var(--gold2);font-weight:800;font-size:15px;margin:0 0 6px">اطلبه دلوقتي — كلّمنا على واتساب أو إيميل</div>
+    <div class="cta-row">
+      <a class="cta-btn wa" href="https://wa.me/201212030491" target="_blank" rel="noopener">واتساب 01212030491</a>
+      <a class="cta-btn mail" href="mailto:scorpio0agency@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A">إيميل</a>
+    </div>
+    <div style="color:var(--mut);font-size:13px;margin-top:10px">ابعتلنا على واتساب 01212030491 أو إيميل scorpio0agency@gmail.com وقوللنا: اسم البيزنس، المجال، المدينة، ولينك صفحتك — وإحنا نعمل التقرير ونبعتهولك.</div></div>
   </div>
 </header>
 <nav class="tabs"><button class="tab active" data-t="food">مطاعم وكافيهات<span class="cnt">5</span></button><button class="tab" data-t="clinics">عيادات ومراكز طبية<span class="cnt">5</span></button><button class="tab" data-t="parts">قطع غيار سيارات<span class="cnt">5</span></button><button class="tab" data-t="furniture">معارض أثاث<span class="cnt">5</span></button></nav>
@@ -386,6 +413,14 @@ footer b{color:var(--gold2)}
       <div class="sect"><div class="lbl gold">٣ أفكار نكتبها إحنا</div><div class="idea"><div class="it">باب HPL ولا CPL؟</div><div class="ih">الفرق في الطبقة والسعر والعمر، وامتى تدفع الفرق فعلاً.</div><div class="if">كاروسيل تعليمي</div></div><div class="idea"><div class="it">ترابيزة بتتحول لسفرة</div><div class="ih">قطعة واحدة بتعمل شغل اتنين في شقة صغيرة.</div><div class="if">ريل ٣٠ ثانية</div></div><div class="idea"><div class="it">استبدال ١٤ يوم: إزاي تستخدمه</div><div class="ih">الشرط والخطوات واللي مش مشمول، مكتوبين قبل الشراء.</div><div class="if">بوست نصي</div></div></div>
     </article></div>
   </section>
+  <div id="radar-cta-end" style="border:1px solid var(--gold);background:linear-gradient(180deg,#152E55,#102444);border-radius:14px;padding:20px 22px;margin:26px 0 8px">
+    <div style="color:var(--gold2);font-weight:800;font-size:19px;margin-bottom:6px">تقرير مجاني عن منافسينك — من غير فلوس ومن غير التزام</div>
+    <p style="margin:0 0 4px;color:var(--txt);line-height:1.85">ملفك على جوجل عامل إيه، مين بينافسك على الكلمة اللي عميلك بيدوّر بيها، وأول ٣ حاجات تعملها الأسبوع ده. ابعت بياناتك وهنعمله ونبعتهولك.</p>
+    <div class="cta-row">
+      <a class="cta-btn wa" href="https://wa.me/201212030491" target="_blank" rel="noopener">واتساب 01212030491</a>
+      <a class="cta-btn mail" href="mailto:scorpio0agency@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A">إيميل</a>
+    </div>
+  </div>
 <footer>
   <div><b>المنهجية:</b> كل منافس هنا متأكد منه من موقعه الرسمي، ولينكات صفحاته مأخوذة من موقعه نفسه مش من تخمين. المعلومات المكتوبة «معروف علنًا» مأخوذة من صفحة الموقع أو المنيو أو صفحة الأسعار.</div>
   <div style="margin-top:8px"><b>اللي مش ظاهر:</b> فيسبوك وإنستجرام بيقفلوا البوستات والتفاعل لأي زائر غير مسجل، فخانة «أقوى ٣ بوستات» فاضية ومكتوب جنبها «مش ظاهر — محتاج لقطة». أول ما توصل لقطة شاشة لأي صفحة، الرقم والفورمات بيتحطوا في مكانهم في نفس اليوم.</div>
