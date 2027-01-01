@@ -1,152 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/en/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/"/>
-  </url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/spare-parts-catalog/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/clothing-store-sizes/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/personal-brand-small-company/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/shop-on-google-maps/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/musical-instruments-shop/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/musical-instruments-teachers/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/real-estate-price-per-meter/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/car-showroom-price-today/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/car-oils-workshop-decision/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/google-maps/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/medical/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/shops/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/pricing/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/how-we-work/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/how-we-work/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/how-we-work/"/>
-  </url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/areas/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/dental-clinic-marketing-alexandria/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/cars/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/parts/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/b2b/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/real-estate/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/chemicals/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/medical-clinics/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/b2b/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/b2b/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/b2b/"/></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/medical-clinics/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/medical-clinics/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/medical-clinics/"/></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/real-estate/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/real-estate/"/><xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/real-estate/"/></url>
-  
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/presentations/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/social-media/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/branding/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/blog/marketing-agency-egypt-checklist/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/blog/marketing-agency-egypt-checklist/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/blog/marketing-agency-egypt-checklist/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/blog/price-quote-items/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/blog/price-quote-items/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/blog/price-quote-items/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/en/services/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/services/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/services/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/services/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/en/presentations/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/presentations/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/presentations/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/en/social-media/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/social-media/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/social-media/"/>
-  </url>
-  <url>
-    <loc>https://scorpio404.github.io/scorpio-agency/en/branding/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://scorpio404.github.io/scorpio-agency/en/branding/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://scorpio404.github.io/scorpio-agency/branding/"/>
-  </url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/tyres/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/furniture/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/restaurants/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/service-centers/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://scorpio404.github.io/scorpio-agency/kit/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://scorpio404.github.io/scorpio-agency/radar/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/library.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/services.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/work.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/about.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/gyms/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/finishing/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/nurseries/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/shipping/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/salons/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/law-accounting/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/chatbot/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/reels/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/leadgen/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://scorpio404.github.io/scorpio-agency/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/about/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/areas/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/article.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/b2b/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/car-oils-workshop-decision/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/car-showroom-price-today/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/clothing-store-sizes/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/dental-clinic-marketing-alexandria/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/marketing-agency-egypt-checklist/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/musical-instruments-shop/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/musical-instruments-teachers/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/personal-brand-small-company/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/price-quote-items/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/real-estate-price-per-meter/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/shop-on-google-maps/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/blog/spare-parts-catalog/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/branding/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/cars/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/chemicals/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/clinics/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/contact/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/about/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/b2b/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/branding/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/contact/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/how-we-work/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/medical-clinics/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/packages/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/presentations/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/pricing/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/real-estate/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/security/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/services/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/services/en.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/social-media/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/work/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/finishing/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/furniture/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/google-maps/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/gyms/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/how-we-work/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/law-accounting/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/library.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/medical-clinics/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/medical/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/nurseries/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/chatbot/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/leadgen/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/packages/reels/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/parts/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/presentations/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/pricing/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/privacy.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/radar/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/radar/weekly.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/real-estate/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/restaurants/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/salons/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/security/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/service-centers/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/services/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/services/ar.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/shipping/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/shops/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/social-media/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/terms.html</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/tyres/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/work/</loc></url>
 </urlset>
