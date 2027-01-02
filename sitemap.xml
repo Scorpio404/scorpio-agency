@@ -88,10 +88,11 @@
   <url><loc>https://scorpio404.github.io/scorpio-agency/terms.html</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/tyres/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/work/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/privacy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
   <url><loc>https://scorpio404.github.io/scorpio-agency/travel/</loc></url>
 
 
   <url><loc>https://scorpio404.github.io/scorpio-agency/training/</loc></url>
-
 
