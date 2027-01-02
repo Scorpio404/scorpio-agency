@@ -1,0 +1,13 @@
+name: check-dashes
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  dashes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if any HTML contains an em dash
+        run: bash check-dashes.sh
