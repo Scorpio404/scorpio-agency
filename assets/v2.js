@@ -64,32 +64,4 @@
     }, { threshold: 0.6 });
     nums.forEach(function (n) { co.observe(n); });
   }
-
-  // ---- content pack calculator (packages page only) ----
-  var cp = document.getElementById("calc-pack");
-  if (cp) {
-    var cm = document.getElementById("calc-market");
-    var outP = document.getElementById("calc-price");
-    var outD = document.getElementById("calc-days");
-    var outR = document.getElementById("calc-rev");
-    var ar = document.documentElement.lang === "ar";
-    var data = {
-      eg:   { starter: ["3,000 \u062c", "5", 1], pro: ["5,000 \u062c", "7", 2], full: ["8,000 \u062c", "10", 4] },
-      intl: { starter: ["$150", "5", 1], pro: ["$299", "7", 2], full: ["$500", "10", 4] }
-    };
-    var days = function (n) { return ar ? n + " \u0623\u064a\u0627\u0645 \u0639\u0645\u0644" : n + " business days"; };
-    var revs = function (n) {
-      if (!ar) { return n === 1 ? "1 round" : n + " rounds"; }
-      return n === 1 ? "\u0645\u0631\u0627\u062c\u0639\u0629 \u0648\u0627\u062d\u062f\u0629" : n === 2 ? "\u0645\u0631\u0627\u062c\u0639\u062a\u064a\u0646" : n + " \u0645\u0631\u0627\u062c\u0639\u0627\u062a";
-    };
-    var render = function () {
-      var row = data[cm.value][cp.value];
-      outP.textContent = row[0];
-      outD.textContent = days(row[1]);
-      outR.textContent = revs(row[2]);
-    };
-    cp.addEventListener("change", render);
-    cm.addEventListener("change", render);
-    render();
-  }
 })();
