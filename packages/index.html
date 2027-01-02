@@ -72,6 +72,15 @@ footer{padding:26px 0;font-size:12px;color:var(--muted)}
 [dir=rtl] li:before{left:auto;right:0}
 [dir=rtl] th,[dir=rtl] td{text-align:right}
 .hidden{display:none}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end;margin-top:8px}
+.calc label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+.calc select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.calc-out{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+.calc-out div{display:grid;gap:4px}
+.calc-out span{font-size:13px;color:var(--muted)}
+.calc-out b{font-size:20px;color:var(--ink)}
+.calc .btn{grid-column:1/-1;justify-self:start}
+@media(max-width:640px){.calc{grid-template-columns:1fr}.calc-out{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body class="v2" dir="rtl"><body class="v2" dir="rtl">
@@ -90,6 +99,31 @@ footer{padding:26px 0;font-size:12px;color:var(--muted)}
     <p class="note" style="margin-top:10px">دي باكدجات بسعر ثابت بتتدفع مرة واحدة. مش بديل عن الإدارة الشهرية.</p>
   </div>
 
+  <section id="calc">
+    <h2>احسب اللي محتاجه</h2>
+    <p class="note" style="margin-bottom:14px">اختار الباكدج والسوق، والسعر والتسليم بيظهروا على طول من الأرقام المنشورة في الصفحة. مفيش رقم بيتغير في المكالمة.</p>
+    <div class="calc">
+      <label>الباكدج
+        <select id="calc-pack">
+          <option value="starter">الأساس</option>
+          <option value="pro" selected>الجاهز</option>
+          <option value="full">الكامل</option>
+        </select>
+      </label>
+      <label>السوق
+        <select id="calc-market">
+          <option value="eg" selected>مصر (جنيه)</option>
+          <option value="intl">خارج مصر (دولار)</option>
+        </select>
+      </label>
+      <div class="calc-out" aria-live="polite">
+        <div><span>السعر</span><b id="calc-price">5,000 ج</b></div>
+        <div><span>التسليم</span><b id="calc-days">7 أيام عمل</b></div>
+        <div><span>المراجعات</span><b id="calc-rev">مراجعتين</b></div>
+      </div>
+      <a class="btn" id="calc-cta" href="mailto:scorpio0agency@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%85%D8%AD%D8%AA%D9%88%D9%89">اطلب الباكدج</a>
+    </div>
+  </section>
   <section>
     <h2>تلات باكدجات</h2>
     <div class="tiers">
