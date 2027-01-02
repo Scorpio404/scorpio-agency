@@ -72,6 +72,15 @@ footer{padding:26px 0;font-size:12px;color:var(--muted)}
 [dir=rtl] li:before{left:auto;right:0}
 [dir=rtl] th,[dir=rtl] td{text-align:right}
 .hidden{display:none}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:end;margin-top:8px}
+.calc label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+.calc select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.calc-out{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+.calc-out div{display:grid;gap:4px}
+.calc-out span{font-size:13px;color:var(--muted)}
+.calc-out b{font-size:20px;color:var(--ink)}
+.calc .btn{grid-column:1/-1;justify-self:start}
+@media(max-width:640px){.calc{grid-template-columns:1fr}.calc-out{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body class="v2" dir="ltr"><body class="v2" dir="ltr">
@@ -90,6 +99,31 @@ footer{padding:26px 0;font-size:12px;color:var(--muted)}
     <p class="note" style="margin-top:10px">These are fixed-price packs, paid once. They are not a replacement for monthly management.</p>
   </div>
 
+  <section id="calc">
+    <h2>Work out what you need</h2>
+    <p class="note" style="margin-bottom:14px">Pick a pack and a market. The price, delivery and revisions come straight from the published table on this page. Nothing changes on the call.</p>
+    <div class="calc">
+      <label>Pack
+        <select id="calc-pack">
+          <option value="starter">Starter</option>
+          <option value="pro" selected>Pro</option>
+          <option value="full">Full</option>
+        </select>
+      </label>
+      <label>Market
+        <select id="calc-market">
+          <option value="eg" selected>Egypt (EGP)</option>
+          <option value="intl">Outside Egypt (USD)</option>
+        </select>
+      </label>
+      <div class="calc-out" aria-live="polite">
+        <div><span>Price</span><b id="calc-price">5,000 EGP</b></div>
+        <div><span>Delivery</span><b id="calc-days">7 business days</b></div>
+        <div><span>Revisions</span><b id="calc-rev">2 rounds</b></div>
+      </div>
+      <a class="btn" id="calc-cta" href="mailto:scorpio0agency@gmail.com?subject=Content%20pack%20order">Order this pack</a>
+    </div>
+  </section>
   <section>
     <h2>Three packs</h2>
     <div class="tiers">
