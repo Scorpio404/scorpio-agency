@@ -23,6 +23,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/v2.css">
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{font:inherit;font-size:14px;font-weight:600;padding:10px 18px;border-radius:999px;border:1px solid rgba(10,10,11,.18);background:transparent;color:var(--ink);cursor:pointer;transition:background .16s,color .16s,border-color .16s}
+.tabs button:hover{border-color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tabpanel{margin:0}
+.tabpanel[hidden]{display:none}
+@media(max-width:640px){.tabs{gap:6px}.tabs button{padding:9px 14px;font-size:13px}}
+</style>
 </head>
 <body class="v2" dir="rtl">
 <header class="v2-hd"><div class="wrap bar">
@@ -54,8 +63,7 @@
 <section class="sec"><div class="wrap">
   <div class="head"><div><div class="k">الخدمات</div><h2><span data-count="16">16</span> خدمة، كل واحدة بصفحة وسعر.</h2></div>
     <a class="more" href="services/">الخدمات كلها</a></div>
-  <div class="g4"><div class="card dark"><h3>النمو والإعلانات</h3><ul class="clean"><li>إدارة منصات المؤسسات والشركات</li><li>إعلانات ممولة (ميتا، جوجل، تيك توك، لينكدإن)</li><li>إعلانات الطريق</li><li>إعلانات تلفزيونية</li><li>SEO — تحسين الظهور في جوجل</li></ul></div><div class="card dark"><h3>المحتوى والسوشيال</h3><ul class="clean"><li>كتابة المحتوى (إعلانات، صفحات، منشورات)</li><li>إنتاج المحتوى (تصوير، فيديو، موشن جرافيك)</li><li>إدارة سوشيال ميديا</li></ul></div><div class="card dark"><h3>البناء والبرمجيات</h3><ul class="clean"><li>تصميم مواقع</li><li>متاجر إلكترونية</li><li>تطبيقات للشركات</li><li>أنظمة إدارية للمحلات والشركات</li><li>نظام ويندوز وأندرويد مترابط للفريق والأسطول</li><li>أنظمة مراقبة بالذكاء الاصطناعي</li></ul></div><div class="card dark"><h3>البراند</h3><ul class="clean"><li>براند فويس — صوت العلامة</li><li>إدارة براندات</li></ul></div></div>
-</div></section>
+  <div class="tabs" role="tablist" aria-label="مجموعات الخدمات"><button type="button" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" tabindex="0">النمو والإعلانات</button><button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1">المحتوى والسوشيال</button><button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">البناء والبرمجيات</button><button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">البراند</button></div><div class="tabpanels"><div class="card dark tabpanel" role="tabpanel" id="panel-0" aria-labelledby="tab-0"><ul class="clean"><li>إدارة منصات المؤسسات والشركات</li><li>إعلانات ممولة (ميتا، جوجل، تيك توك، لينكدإن)</li><li>إعلانات الطريق</li><li>إعلانات تلفزيونية</li><li>SEO — تحسين الظهور في جوجل</li></ul></div><div class="card dark tabpanel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden><ul class="clean"><li>كتابة المحتوى (إعلانات، صفحات، منشورات)</li><li>إنتاج المحتوى (تصوير، فيديو، موشن جرافيك)</li><li>إدارة سوشيال ميديا</li></ul></div><div class="card dark tabpanel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden><ul class="clean"><li>تصميم مواقع</li><li>متاجر إلكترونية</li><li>تطبيقات للشركات</li><li>أنظمة إدارية للمحلات والشركات</li><li>نظام ويندوز وأندرويد مترابط للفريق والأسطول</li><li>أنظمة مراقبة بالذكاء الاصطناعي</li></ul></div><div class="card dark tabpanel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden><ul class="clean"><li>براند فويس — صوت العلامة</li><li>إدارة براندات</li></ul></div></div></div>
 
 <section class="sec paper2"><div class="wrap">
   <div class="head"><div><div class="k">بسعر معلن</div><h2>خدمات ليها صفحة كاملة وسعر مكتوب.</h2>
@@ -135,6 +143,67 @@
   <div class="faq"><details><summary>ليه الأسعار معلنة على الموقع؟</summary><p>لأن اللي بيسأل عن السعر بيسأل عليه في كل مكان. اللي مش كاتب بيخلي العميل يفترض إنه الأغلى، أو يضيع وقته في مكالمة مش هتوصل لحاجة. الرقم المنشور هو نفسه اللي في العرض المكتوب.</p></details><details><summary>بتدفع إمتى؟</summary><p>في الباقات اللي بتتدفع مرة واحدة: نصف المبلغ للبدء ونصفه قبل التسليم. الباقات الشهرية بعقد شهري، ومفيش دفعة مقدمة لسنة كاملة.</p></details><details><summary>الإعلانات المدفوعة داخل في السعر؟</summary><p>لا. ميزانية الإعلان بتدفعها للمنصة مش لنا، ومفيش أي عمولة على الإعلانات عندنا.</p></details><details><summary>بتوعدوا بأرقام؟</summary><p>لا. مفيش «هنجيب لك كذا اتصال». فيه شغل مكتوب بيتعمل في وقته، وتقرير شهري بالأرقام، ومراجعة شهر بشهر.</p></details><details><summary>بتشتغلوا بره إسكندرية؟</summary><p>أيوه، على مستوى مصر. وشغل الملف التجاري والمحتوى مش محتاج وجود فيزيائي. والمحتوى الطبي للسوق السعودي بيتسلم عن بعد.</p></details><details><summary>إيه اللي مش داخل في أي رقم؟</summary><p>الإعلانات المدفوعة، والتصوير الفوتوغرافي أو الفيديو، والترجمة، وتكاليف الأدوات المدفوعة زي الاستضافة والاشتراكات.</p></details></div>
 </div></section>
 
+<section class="sec" id="mini-radar"><div class="wrap">
+  <div class="head"><div><div class="k">رادار سريع</div><h2>٥ أسئلة تقولك موقعك فين.</h2></div>
+    <a class="more" href="radar/">الرادار الكامل</a></div>
+  <form class="mini" id="miniForm" novalidate>
+    <ol class="clean rlist">
+      <li><span class="rq">عندك صفحة على جوجل مابس فيها صور ومواعيد متحدّثة؟</span>
+        <span class="ro"><label><input type="radio" name="q0" value="1"> أيوه</label><label><input type="radio" name="q0" value="0"> لأ</label></span></li>
+      <li><span class="rq">آخر بوست على صفحتك كان خلال الأسبوعين اللي فاتوا؟</span>
+        <span class="ro"><label><input type="radio" name="q1" value="1"> أيوه</label><label><input type="radio" name="q1" value="0"> لأ</label></span></li>
+      <li><span class="rq">تعرف أسعار أقرب 3 منافسين ليك؟</span>
+        <span class="ro"><label><input type="radio" name="q2" value="1"> أيوه</label><label><input type="radio" name="q2" value="0"> لأ</label></span></li>
+      <li><span class="rq">عندك طريقة واحدة واضحة بتجيب بيها عميل جديد كل شهر؟</span>
+        <span class="ro"><label><input type="radio" name="q3" value="1"> أيوه</label><label><input type="radio" name="q3" value="0"> لأ</label></span></li>
+      <li><span class="rq">لو حد سأل «إيه اللي يميزكم؟» عندك إجابة في سطر؟</span>
+        <span class="ro"><label><input type="radio" name="q4" value="1"> أيوه</label><label><input type="radio" name="q4" value="0"> لأ</label></span></li>
+    </ol>
+    <button type="submit" class="btn">شوف النتيجة</button>
+    <p class="rnote">مفيش إيميل ومفيش تسجيل. النتيجة بتتحسب في المتصفح وبس.</p>
+    <div class="rout" id="miniOut" hidden aria-live="polite"></div>
+  </form>
+</div></section>
+<style>
+.rlist{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid rgba(10,10,11,.12)}
+.rlist li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(10,10,11,.12);flex-wrap:wrap}
+.rq{font-weight:600;font-size:16px;flex:1 1 260px}
+.ro{display:flex;gap:14px}
+.ro label{display:flex;align-items:center;gap:6px;font-size:15px;cursor:pointer}
+.rnote{font-size:13px;opacity:.6;margin:12px 0 0}
+.rout{margin-top:18px;padding:20px;border-radius:14px;background:var(--paper,#f4f1ec);border:1px solid rgba(10,10,11,.12)}
+.rout b{display:block;font-size:20px;margin-bottom:6px}
+.rout p{margin:0 0 12px}
+@media(max-width:640px){.rq{font-size:15px}.ro{gap:18px}}
+</style>
+<script>
+(function(){
+  var f=document.getElementById('miniForm'), out=document.getElementById('miniOut');
+  if(!f||!out) return;
+  var bands=[
+    [0,1,'الرادار شايف فراغ','مفيش أساس ثابت على النت. ابدأ بخطوة واحدة: صفحة مابس مضبوطة، وبعدها نشوف مين المنافسين.','radar/'],
+    [2,3,'في أساس، ناقصه نظام','عندك حاجات شغالة بس متفرقة. الرادار بيرتبها في خطة شهر.','radar/'],
+    [4,5,'شغلك ماشي، ناقصه قياس','الأساس موجود. اللي ناقص أرقام تتابع بيها، وده اللي بنقيسه.','contact/']
+  ];
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var score=0, answered=0;
+    for(var i=0;i<5;i++){
+      var r=f.querySelector('input[name="q'+i+'"]:checked');
+      if(r){answered++; score+=parseInt(r.value,10);}
+    }
+    if(answered<5){
+      out.hidden=false;
+      out.innerHTML='<b>ناقص '+ (5-answered) +' سؤال</b><p>جاوب على الخمسة كلهم عشان النتيجة تطلع صح.</p>';
+      return;
+    }
+    var band=bands.filter(function(b){return score>=b[0]&&score<=b[1];})[0];
+    out.hidden=false;
+    out.innerHTML='<b>'+score+' من ٥ — '+band[2]+'</b><p>'+band[3]+'</p><a class="btn" href="'+band[4]+'">'+(band[4]==='contact/'?'احجز جلسة':'افتح الرادار')+'</a>';
+  });
+})();
+</script>
+
 <section class="band" id="contact"><div class="wrap">
   <div class="k">الخطوة الأولى</div>
   <h2>ابعت نوع نشاطك ومدينتك. الباقي بنمشيه إحنا.</h2>
@@ -159,6 +228,31 @@
 <div class="bot"><div>© 2027 سكوربيو · سكوربيو · الإسكندرية، مصر</div><div>مفيش أرقام مخترعة، ومفيش شغل مش بتاعنا معروض كإنه بتاعنا.</div></div>
 </div></footer>
 <script src="assets/v2.js" defer></script>
+<script>
+(function(){
+  var list=document.querySelector('.tabs');
+  if(!list) return;
+  var tabs=[].slice.call(list.querySelectorAll('[role=tab]'));
+  var panels=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'));});
+  var select=function(i){
+    tabs.forEach(function(t,j){
+      t.setAttribute('aria-selected',j===i?'true':'false');
+      t.tabIndex=j===i?0:-1;
+      if(panels[j]) panels[j].hidden=(j!==i);
+    });
+  };
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(i);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key, n=null;
+      if(k==='ArrowRight'||k==='ArrowDown') n=(i+1)%tabs.length;
+      if(k==='ArrowLeft'||k==='ArrowUp') n=(i-1+tabs.length)%tabs.length;
+      if(k==='Home') n=0;
+      if(k==='End') n=tabs.length-1;
+      if(n!==null){e.preventDefault();tabs[n].focus();select(n);}
+    });
+  });
+})();
+</script>
 </body></html>
-
 
