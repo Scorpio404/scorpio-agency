@@ -69,13 +69,11 @@
   <url><loc>https://scorpio404.github.io/scorpio-agency/presentations/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/pricing/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/printing/</loc></url>
-
   <url><loc>https://scorpio404.github.io/scorpio-agency/privacy.html</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/radar/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/radar/weekly.html</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/real-estate/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/repair/</loc></url>
-
   <url><loc>https://scorpio404.github.io/scorpio-agency/restaurants/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/salons/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/security/</loc></url>
@@ -88,13 +86,10 @@
   <url><loc>https://scorpio404.github.io/scorpio-agency/terms.html</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/tyres/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/work/</loc></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/privacy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/medical/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://scorpio404.github.io/scorpio-agency/en/areas/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-</urlset>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/privacy/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/terms/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/medical/</loc></url>
+  <url><loc>https://scorpio404.github.io/scorpio-agency/en/areas/</loc></url>
   <url><loc>https://scorpio404.github.io/scorpio-agency/travel/</loc></url>
-
-
   <url><loc>https://scorpio404.github.io/scorpio-agency/training/</loc></url>
-
+</urlset>
